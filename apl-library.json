@@ -1,20 +1,20 @@
 {
-  "name": "llmflow_core",
-  "package": "llmflow-core",
-  "version": "1.0.0",
-  "title": "مكتبة llmflow_core — مكتبة llmflow للغة APL للغة APL",
-  "description": "مكتبة llmflow للغة APL. كلمات عربية للغة APL تلف حزمة llmflow.",
-  "entry": "llmflow_core_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "llmflow-core"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "llmflow_core"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-llmflow_core"
+ "name": "llmflow_core",
+ "package": "llmflow-core",
+ "version": "1.0.0",
+ "title": "مكتبة llmflow_core للغة APL",
+ "description": "مكتبة llmflow للغة APL. كلمات عربية للغة APL تلف حزمة llmflow.",
+ "entry": "llmflow_core_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "llmflow-core"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "llmflow_core"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-llmflow_core"
 }
